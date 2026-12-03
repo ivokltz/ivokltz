@@ -1,5 +1,5 @@
 <p align="center"> ${\textsf{\color{#3f3688}eternal}}$ ${\textsf{\color{#4f459c}love,}}$ ${\textsf{\color{#8578d4}daddy。}}$ ${\textsf{\color{#c9b6ec}୨୧}}$
-<p align="center"><img alt="daddy" src="https://github.com/user-attachments/assets/9f2f33e2-6c13-44e2-91f4-a58cd12fe71b" />
+<p align="center"><img alt="daddy" src="https://i.gifer.com/5bcI.gif" />
 
 </div>
 <div align="center"> 
