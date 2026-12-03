@@ -1,4 +1,4 @@
-<p align="center"> ${\textsf{\color{#3f3688}eternal}}$ ${\textsf{\color{#4f459c}love,}}$ ${\textsf{\color{#8578d4}daddy。}}$ ${\textsf{\color{#c9b6ec}୨୧}}$
+<p align="center"> ${\textsf{\color{#8c8c8c}well}}$ ${\textsf{\color{#a0a1a0}my}}$ ${\textsf{\color{#b5b5b5}boyfriend's}}$ ${\textsf{\color{#c9cac9}in}}$ ${\textsf{\color{#dedede}a}}$ ${\textsf{\color{#f2f3f2}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
 <p align="center"><img alt="daddy" src="https://i.gifer.com/5bcI.gif" />
 
 </div>
