@@ -1,4 +1,4 @@
-<p align="center"> ${\textsf{\color{#8c8c8c}well}}$ ${\textsf{\color{#a0a1a0}my}}$ ${\textsf{\color{#b5b5b5}boyfriend's}}$ ${\textsf{\color{#c9cac9}in}}$ ${\textsf{\color{#dedede}a}}$ ${\textsf{\color{#f2f3f2}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
+<p align="center"> ${\textsf{\color{#8a8a8a}well}}$ ${\textsf{\color{#9f9f9f}my}}$ ${\textsf{\color{#b5b5b5}boyfriend's}}$ ${\textsf{\color{#cbcbcb}in}}$ ${\textsf{\color{#e0e0e0}a}}$ ${\textsf{\color{#f6f6f6}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
 <p align="center"><img alt="nein" src="https://github.com/user-attachments/assets/08118454-9320-4ad6-bd07-f20d776c0379" />
 
 </div>
