@@ -1,4 +1,5 @@
 <p align="center"><img align="left" alt="tumblr_m6iudr8qUz1rzoskto2_500" src="https://github.com/user-attachments/assets/858bf2f3-4a17-4118-b3fc-7ac75aeb98c9" />
+</p>
 <p align="center"><a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fivokltz%2F"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fivokltz%2F&label=%F0%96%A5%BB%20%D7%81%20%D7%85%20%20%20%20%20%F0%9D%91%A0%F0%9D%91%A4%F0%9D%91%92%F0%9D%91%92%F0%9D%91%A1%F0%9D%91%A0%20!%20.%20&labelColor=%23e9e9e9&countColor=%235e5e5e&style=flat-square" /></a>ㅤ 
 <p align="center"><sub>${\textsf{\color{#8a8a8a}well}}$ㅤ ${\textsf{\color{#9f9f9f}my}}$ㅤ ${\textsf{\color{#b5b5b5}boyfriend's}}$ㅤ ${\textsf{\color{#cbcbcb}in}}$ ㅤ ${\textsf{\color{#e0e0e0}a}}$ㅤ ${\textsf{\color{#f6f6f6}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
 
@@ -17,7 +18,7 @@
  </br>
   </br>
 </td></tr></table>
-<p align="center"><sub>${\textsf{\color{#8a8a8a}github}}$ㅤ ${\textsf{\color{#9f9f9f}best}}$ㅤ ${\textsf{\color{#b5b5b5}viewed}}$ㅤ ${\textsf{\color{#cbcbcb}on}}$ ㅤ ${\textsf{\color{#e0e0e0}laptop/}}$ㅤ ${\textsf{\color{#f6f6f6}pc! }}$
+
 
 
 
