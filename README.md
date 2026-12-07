@@ -6,9 +6,7 @@
 </div> 
  <div align="center">
  
- <table>
-  <tr>
-    <td>
+<table width=“XXX” height=“100”><tr><td>
 
 <div align="center"> </div> 
 
@@ -17,12 +15,9 @@
 <div align="center"> ㅤ </div>
 ────────────────────────
 <p align="center"> $\color{#b5b5b5}{\textsf{ㅤTitlesㅤㅤ}}$
-<p align="left"> 
-<sub>[pt-everypony](https://github.com/pt-everypony)'s Tom Kaulitz ♡
-
-  </details>
-  </td>
-  </tr>
+<p align="left"> <sub><a href="https://github.com/pt-everypony"> pt-everypony</a>'s Tom Kaulitz ♡
+ 
+</td></tr></table>
 
 
 
