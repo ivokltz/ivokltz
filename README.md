@@ -18,7 +18,7 @@
  </br>
   </br>
 </td></tr></table>
-
+<p align="center"><sub>${\textsf{\color{#8a8a8a}github}}$ㅤ ${\textsf{\color{#9f9f9f}best}}$ㅤ ${\textsf{\color{#b5b5b5}viewed}}$ㅤ ${\textsf{\color{#cbcbcb}on}}$ ㅤ ${\textsf{\color{#e0e0e0}laptop/}}$ㅤ ${\textsf{\color{#f6f6f6}pc! }}$
 
 
 
