@@ -7,7 +7,7 @@
 </div> 
  <div align="center">
  
-<table width=“50” height=“100”><tr><td>
+<table><tr><td>
 
 <div align="center"> </div> 
 
