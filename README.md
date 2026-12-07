@@ -13,7 +13,7 @@
 <img src="https://github.com/user-attachments/assets/b69756d1-bdcd-4b48-a40d-b2c752dda468" />ㅤ[<img alt="tumblr_9e20acb89de357306c3a3a6a43c40617_076e99fa_75" src="https://github.com/user-attachments/assets/1ee609ef-e509-4841-a44a-b5660184300e" />](https://rentry.co/attesfandom)</a>ㅤ✚ㅤ[<img alt="tumblr_b258816bf6c738f31f3e5a46054a3693_61202ef1_75" src="https://github.com/user-attachments/assets/ca348e70-3bb4-4643-a5b7-a0074d5bd137" />](https://atteiu.atabook.org/)</a>ㅤ<img alt="IMG-7166" src="https://github.com/user-attachments/assets/40304dac-42bf-47ea-aadc-df29844659ee" />
 </br>
 ──────────────────────
-<p align="center"><a href="https://github.com/pt-everypony"> pt-everypony</a> $\color{#e0e0e0}{\textsf{'s Tom Kaulitz ♡}}$
+<p align="center"><sup> <a href="https://github.com/pt-everypony"> pt-everypony</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$
  </br>
   </br>
 </td></tr></table>
