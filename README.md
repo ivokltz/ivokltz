@@ -1,5 +1,7 @@
-<p align="center"> ${\textsf{\color{#8a8a8a}well}}$ ${\textsf{\color{#9f9f9f}my}}$ ${\textsf{\color{#b5b5b5}boyfriend's}}$ ${\textsf{\color{#cbcbcb}in}}$ ${\textsf{\color{#e0e0e0}a}}$ ${\textsf{\color{#f6f6f6}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
-<img align="left" alt="tommy" src="https://github.com/user-attachments/assets/f979d952-96e1-487a-a915-da8db21f1c12" />
+<p align="center"></sub> ${\textsf{\color{#8a8a8a}well}}$ ${\textsf{\color{#9f9f9f}my}}$ ${\textsf{\color{#b5b5b5}boyfriend's}}$ ${\textsf{\color{#cbcbcb}in}}$ ${\textsf{\color{#e0e0e0}a}}$ ${\textsf{\color{#f6f6f6}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
+<p align="center"><img align="left" alt="tommy" src="https://github.com/user-attachments/assets/f979d952-96e1-487a-a915-da8db21f1c12" />
+
+</p>
 
 
 </div>
