@@ -14,6 +14,8 @@
 ──────────────────────
 
 <sup> <a href="https://github.com/pt-everypony"> pt-everypony</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$
+</br>
+<sup> <a href="https://github.com/PT-OF-CHRISTMAS"> PT-OF-CHRISTMAS</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
  </br>
   </br>
 </td></tr></table>
