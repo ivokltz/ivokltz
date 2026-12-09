@@ -13,9 +13,9 @@
 </br>
 ──────────────────────
 
-<sup> <a href="https://github.com/pt-everypony"> pt-everypony</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$
+<sup> [pt=everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$
 </br>
-<a href="https://github.com/PT-OF-CHRISTMAS"> PT-OF-CHRISTMAS</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
+[PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
  </br>
   </br>
 </td></tr></table>
