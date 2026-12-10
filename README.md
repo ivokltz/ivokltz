@@ -13,7 +13,7 @@
  </details> 
 </br>
 
-<sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
+<sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a> ㅤ $\color{#9f9f9f}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
  </br>
 </td></tr></table>
 <div align="center"> </div> 
