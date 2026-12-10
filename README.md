@@ -1,6 +1,7 @@
 <p align="center"><img align="left" alt="tumblr_m6iudr8qUz1rzoskto2_500" src="https://github.com/user-attachments/assets/858bf2f3-4a17-4118-b3fc-7ac75aeb98c9" />
 <p align="center"><sub>${\textsf{\color{#8a8a8a}well}}$ㅤ ${\textsf{\color{#9f9f9f}my}}$ㅤ ${\textsf{\color{#b5b5b5}boyfriend's}}$ㅤ ${\textsf{\color{#cbcbcb}in}}$ ㅤ ${\textsf{\color{#e0e0e0}a}}$ㅤ ${\textsf{\color{#f6f6f6}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
 </br>
+</br>
  
 </div> 
  <div align="center">
