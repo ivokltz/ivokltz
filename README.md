@@ -13,7 +13,7 @@
 </br>
 ──────────────────────
 
-<sup> [pt=everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$
+<sup> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a> ㅤ [THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a> ㅤ [PIERCE-THE-PONY](https://github.com/PIERCE-THE-PONY#:~:text=ivokltz)</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$
 </br>
 [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a> ㅤ $\color{#e0e0e0}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
  </br>
