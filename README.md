@@ -8,7 +8,7 @@
 
 <details> <summary> <sub>$\color{#e0e0e0}{\textsf{PT ㅤ 's ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$ </summary>
 
- <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=Kaulitz)</a>ㅤ[PIERCE-THE-PONY](https://github.com/PIERCE-THE-PONY#:~:text=ivokltz)</a> ㅤ 
+ <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a>ㅤ[PIERCE-THE-PONY](https://github.com/PIERCE-THE-PONY#:~:text=ivokltz)</a> ㅤ 
  </details> 
 </br>
 
