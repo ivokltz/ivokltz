@@ -10,7 +10,7 @@
 
  <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a>ㅤ[PIERCE-THE-PONY](https://github.com/PIERCE-THE-PONY#:~:text=ivokltz)</a>ㅤ
  </br>
- [pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>ㅤ
+ [pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>ㅤ[Knox-Event](https://github.com/Knox-Event#:~:text=𝐢𝐯𝐨𝐤𝐥𝐭𝐳)</a>ㅤ
  </details> 
 </br>
 
