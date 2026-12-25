@@ -12,8 +12,7 @@
  </br>
  [THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a>ㅤ[Knox-Event](https://github.com/Knox-Event#:~:text=𝐢𝐯𝐨𝐤𝐥𝐭𝐳)</a>ㅤ
  </details> 
-</br>
-<img alt="1c7be76d5e499562052340236f50df5a (1) (1)" src="https://github.com/user-attachments/assets/608a2f0d-2833-4d39-8ad4-59c665b0d580" />
+<p align="center"><img alt="1c7be76d5e499562052340236f50df5a (1) (1)" src="https://github.com/user-attachments/assets/608a2f0d-2833-4d39-8ad4-59c665b0d580" />
 
 <sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a>$\color{#9f9f9f}{\textsf{ㅤ 's}}$
 </br>
