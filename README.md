@@ -4,7 +4,7 @@
  
 <table><tr><td>
 
-<details> <summary> <sub>$\color{#e0e0e0}{\textsf{PTㅤ'sㅤTomㅤKtlz }}$ </summary>
+<details> <summary> <sub>$\color{#e0e0e0}{\textsf{PTㅤ'sㅤTomㅤKautlitz }}$ </summary>
 
  <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>
  </br>
