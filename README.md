@@ -6,11 +6,11 @@
 
 <details> <summary> <sub>$\color{#e0e0e0}{\textsf{PT ㅤ's Tom Kaulitz }}$ </summary>
 
- <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>
+ <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a> [pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>
  </br>
 [PIERCE-THE-PONY](https://github.com/PIERCE-THE-PONY#:~:text=ivokltz)</a>ㅤ
  </br>
- [THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a>ㅤ[Knox-Event](https://github.com/Knox-Event#:~:text=𝐢𝐯𝐨𝐤𝐥𝐭𝐳)</a>ㅤ
+ [THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a> [Knox-Event](https://github.com/Knox-Event#:~:text=𝐢𝐯𝐨𝐤𝐥𝐭𝐳)</a>ㅤ
  </details> 
 <p align="center"><img alt="1c7be76d5e499562052340236f50df5a (1) (1)" src="https://github.com/user-attachments/assets/608a2f0d-2833-4d39-8ad4-59c665b0d580" />
 
