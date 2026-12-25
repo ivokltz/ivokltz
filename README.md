@@ -21,7 +21,7 @@ $\color{#9f9f9f}{\textsf{naughty ㅤ list ㅤ !}}$
 </td></tr></table>
 <div align="center"> </div> 
 
-[<img alt="tumblr_9e20acb89de357306c3a3a6a43c40617_076e99fa_75" src="https://github.com/user-attachments/assets/1ee609ef-e509-4841-a44a-b5660184300e" />](https://rentry.co/attesfandom)</a>ㅤㅤ[<img alt="tumblr_b258816bf6c738f31f3e5a46054a3693_61202ef1_75" src="https://github.com/user-attachments/assets/ca348e70-3bb4-4643-a5b7-a0074d5bd137" />](https://atteiu.atabook.org/)</a>
+[<img alt="tumblr_9e20acb89de357306c3a3a6a43c40617_076e99fa_75" src="https://github.com/user-attachments/assets/1ee609ef-e509-4841-a44a-b5660184300e" />](https://rentry.co/attesfandom)</a> ⊹ ⁺ [<img alt="tumblr_b258816bf6c738f31f3e5a46054a3693_61202ef1_75" src="https://github.com/user-attachments/assets/ca348e70-3bb4-4643-a5b7-a0074d5bd137" />](https://atteiu.atabook.org/)</a>
 
 
 
