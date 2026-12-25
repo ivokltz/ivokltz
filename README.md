@@ -8,13 +8,17 @@
 
 <details> <summary> <sub>$\color{#e0e0e0}{\textsf{PT ㅤ 's ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$ </summary>
 
- <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a>ㅤ[PIERCE-THE-PONY](https://github.com/PIERCE-THE-PONY#:~:text=ivokltz)</a>ㅤ
+ <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>
  </br>
- [pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>ㅤ[Knox-Event](https://github.com/Knox-Event#:~:text=𝐢𝐯𝐨𝐤𝐥𝐭𝐳)</a>ㅤ
+[PIERCE-THE-PONY](https://github.com/PIERCE-THE-PONY#:~:text=ivokltz)</a>ㅤ
+ </br>
+ [THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a>ㅤ[Knox-Event](https://github.com/Knox-Event#:~:text=𝐢𝐯𝐨𝐤𝐥𝐭𝐳)</a>ㅤ
  </details> 
 </br>
 
-<sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a> ㅤ $\color{#9f9f9f}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
+<sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a> ㅤ 
+</br>
+$\color{#9f9f9f}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
  </br>
 </td></tr></table>
 <div align="center"> </div> 
