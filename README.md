@@ -1,12 +1,11 @@
 <p align="center"><img align="left" alt="tumblr_m6iudr8qUz1rzoskto2_500" src="https://github.com/user-attachments/assets/858bf2f3-4a17-4118-b3fc-7ac75aeb98c9" />
- </br>
 <p align="center"><sub>${\textsf{\color{#8a8a8a}well}}$ㅤ ${\textsf{\color{#9f9f9f}my}}$ㅤ ${\textsf{\color{#b5b5b5}boyfriend's}}$ㅤ ${\textsf{\color{#cbcbcb}in}}$ ㅤ ${\textsf{\color{#e0e0e0}a}}$ㅤ ${\textsf{\color{#f6f6f6}band。}}$ ${\textsf{\color{#ffffff}୨୧}}$
 </div> 
  <div align="center">
  
 <table><tr><td>
 
-<details> <summary> <sub>$\color{#e0e0e0}{\textsf{PT ㅤ 's ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$ </summary>
+<details> <summary> <sub>$\color{#e0e0e0}{\textsf{ ㅤ Tom ㅤ Kaulitz ㅤ ♡}}$ </summary>
 
  <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>
  </br>
@@ -18,7 +17,7 @@
 
 <sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a> ㅤ 
 </br>
-$\color{#9f9f9f}{\textsf{'s ㅤ naughty ㅤ list ㅤ !}}$
+$\color{#9f9f9f}{\textsf{naughty ㅤ list ㅤ !}}$
  </br>
 </td></tr></table>
 <div align="center"> </div> 
