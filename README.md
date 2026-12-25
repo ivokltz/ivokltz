@@ -4,7 +4,7 @@
  
 <table><tr><td>
 
-<details> <summary> <sub>$\color{#e0e0e0}{\textsf{PTㅤ'sㅤTomㅤKaulitz }}$ </summary>
+<details> <summary> <sub>$\color{#e0e0e0}{\textsf{PT ㅤ's Tom Kaulitz }}$ </summary>
 
  <sub> [pt-everypony](https://github.com/pt-everypony#:~:text=ivokltz)</a>ㅤ[pt-fashion](https://github.com/pt-fashion#:~:text=ivokltz)</a>
  </br>
@@ -14,7 +14,7 @@
  </details> 
 <p align="center"><img alt="1c7be76d5e499562052340236f50df5a (1) (1)" src="https://github.com/user-attachments/assets/608a2f0d-2833-4d39-8ad4-59c665b0d580" />
 
-<sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a>$\color{#9f9f9f}{\textsf{ㅤ 's}}$
+<sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a>$\color{#9f9f9f}{\textsf{ ㅤ's}}$
 </br>
 $\color{#9f9f9f}{\textsf{naughty ㅤ list ㅤ !}}$
  </br>
