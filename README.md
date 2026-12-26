@@ -1,3 +1,4 @@
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&pause=1000&color=A4A4A4&center=true&vCenter=true&width=435&lines=QUIT+COPYING+MY+LIFE;%E2%9C%B7;pure+bullsh*t" alt="Typing SVG" /></a>
 <p align="center"><img align="left" alt="tumblr_m6iudr8qUz1rzoskto2_500" src="https://github.com/user-attachments/assets/858bf2f3-4a17-4118-b3fc-7ac75aeb98c9" />
 </div> 
  <div align="center">
