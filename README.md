@@ -16,7 +16,9 @@
 
 <sup> [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS#:~:text=ivokltz)</a>$\color{#9f9f9f}{\textsf{ ㅤ's}}$
 </br>
-$\color{#9f9f9f}{\textsf{naughty ㅤ list ㅤ !}}$
+$\color{#9f9f9f}{\textsf{naughty ㅤ list ㅤ !}}$ ㅤ <img alt="IMG-7166" src="https://github.com/user-attachments/assets/154faef8-9122-4891-ad05-152749e74180" />
+
+
  </br>
 </td></tr></table>
 <div align="center"> </div> 
