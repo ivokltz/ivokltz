@@ -13,7 +13,9 @@
  </br>
  [THE-TEMPIST](https://github.com/THE-TEMPIST#:~:text=ivokltz)</a> [Knox-Event](https://github.com/Knox-Event#:~:text=𝐢𝐯𝐨𝐤𝐥𝐭𝐳)</a>ㅤ
  </br>
-[pt-fandom](https://github.com/pt-fandom#:~:text=ivokltz)</a>ㅤ
+[pt-fandom](https://github.com/pt-fandom#:~:text=ivokltz)</a>ㅤ[Bunny-town](https://github.com/Bunny-town#:~:text=ivokltz)</a>ㅤ
+ </br>
+[pony-town-nominations](https://github.com/pony-town-nominations#:~:text=ivokltz)</a>ㅤ
  </details> 
 <p align="center"><img alt="1c7be76d5e499562052340236f50df5a (1) (1)" src="https://github.com/user-attachments/assets/608a2f0d-2833-4d39-8ad4-59c665b0d580" />
 
